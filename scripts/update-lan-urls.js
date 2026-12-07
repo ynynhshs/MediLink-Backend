@@ -12,8 +12,7 @@ const urls = {
   4: 'http://192.168.3.246:3004/pages/login.html',// Laboratory
   5: 'http://192.168.1.55:3005',                 // Pharmacy
   6: 'http://192.168.1.56:3006',                 // Billing
-  7: 'http://192.168.1.57:3007',                 // HR
-  8: 'http://192.168.1.58:3008',                 // Bed Allocation
+  7: 'http://192.168.1.57:3007',                // Bed Allocation
   9: 'http://192.168.1.59:3009'                  // OR Scheduling
 };
 
