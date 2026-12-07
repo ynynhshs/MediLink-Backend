@@ -10,7 +10,7 @@ const ADMISSIONS = {
     id: 1,
     name: 'Patient Registration and Admission Management',
     status: 'Available',
-    url: 'https://mediadmit.onrender.com'
+    url: 'https://mediadmit-system-and.onrender.com/login'
 };
 
 async function updateAdmissionsSubsystem() {

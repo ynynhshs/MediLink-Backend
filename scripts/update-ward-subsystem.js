@@ -9,7 +9,7 @@ const WARD = {
     id: 8,
     name: 'Bed Allocation and Inpatient Ward Management',
     status: 'Available',
-    url: 'https://bed-allocation.onrender.com' // <--- Paste your Render URL here
+    url: 'https://bed-allocation-v2.onrender.com' // <--- Paste your Render URL here
 };
 
 async function update() {
