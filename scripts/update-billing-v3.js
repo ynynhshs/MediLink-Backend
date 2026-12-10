@@ -8,19 +8,16 @@ const BILLING = {
     name: 'Billing and Payment',
     description: 'Manage hospital billing transactions, payments, and patient charges.',
     status: 'Available',
-    url: 'https://medilink-billingv2.onrender.' // <-- Paste your URL here
+    url: 'https://billing-ver2.onrender.com/' // <-- Paste your Render URL here
 };
 
 async function update() {
     try {
         await connectDB();
         if (mongoose.connection.name !== 'medilink_lab_dev') throw new Error('Wrong database.');
-        if (!process.argv.includes('--apply')) {
-            console.log('DRY RUN: Use --apply to save.');
-            return;
-        }
+        if (!process.argv.includes('--apply')) { console.log('DRY RUN: Use --apply to save.'); return; }
         await Subsystem.updateOne({ id: BILLING.id }, { $set: { name: BILLING.name, description: BILLING.description, status: BILLING.status, url: BILLING.url } });
-        console.log('✅ BILLING SUBSYSTEM UPDATED');
+        console.log('✅ BILLING SUBSYSTEM UPDATED (v3)');
     } catch (err) { console.error(err); }
     finally { await mongoose.disconnect(); }
 }

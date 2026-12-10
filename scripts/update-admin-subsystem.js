@@ -10,7 +10,7 @@ const ADMIN = {
     id: 7, // Based on your database list
     name: 'Hospital Administration, HR, and Reporting',
     status: 'Available',
-    url: 'https://hospital-admin-jnzr.onrender.com' // Your correct live URL
+    url: 'https://hrmanagement-v2.onrender.com/' // Your correct live URL
 };
 
 async function updateAdminSubsystem() {
